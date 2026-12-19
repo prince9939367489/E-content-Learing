@@ -11,13 +11,15 @@ This repository demonstrates a separated React and Express architecture:
 - **Authentication:** email/password login, bcrypt password hashing, and 24-hour JWT bearer tokens
 - **Core data:** users, profiles, courses, enrollments, ratings, and feedback
 
-## Application output
+## Try the learner demo
 
-The full local application includes a landing page, an API-backed course catalogue, sign-up and login forms, a protected feedback form, an honest project About page, and responsive navigation for signed-in and signed-out users.
+The full local application includes a landing page, an API-backed course catalogue, sign-up and login forms, a protected feedback form, an About page, and responsive navigation for signed-in and signed-out users.
 
 **Live portfolio demo:** [Open the E-Content Learning Platform](https://prince-learnspace-demo.princekumar120207.chatgpt.site)
 
-The public demo uses representative course data and browser-only account actions so every visitor can explore the interface without sharing credentials. The full API-backed version still runs locally with MongoDB using the instructions below.
+Open the course catalogue and choose a course to see what a learner can explore. The demo uses sample courses and simulates account actions in your browser. Use fictional details if you try the forms.
+
+To test registration, enrollment and feedback with the Express API and MongoDB, follow [Run locally](#run-locally).
 
 ## Features
 
